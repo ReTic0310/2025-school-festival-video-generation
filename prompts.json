@@ -1,0 +1,54 @@
+{
+  "edit_prompts": [
+    {
+      "id": "clothing_plain_polo",
+      "prompt": "Change ONLY the clothing to a plain, solid-color short-sleeve polo shirt (no logos or patterns). Keep the same person, identity, hairstyle, face, body shape, pants, pose, camera framing, background, lighting, and temporal motion unchanged.",
+      "negative_prompt": "no pose change, no motion change, no background change, no lighting change, no accessories added, no patterns, no text graphics, no flicker"
+    },
+    {
+      "id": "clothing_plain_sweatshirt",
+      "prompt": "Change ONLY the clothing to a plain, solid-color crewneck sweatshirt (minimal thickness, no logos or patterns). Keep the same person, identity, hairstyle, face, body shape, pose, camera framing, background, lighting, and temporal motion exactly the same.",
+      "negative_prompt": "no pose change, no motion change, no background change, no lighting change, no accessories added, no patterns, no text graphics, no flicker"
+    },
+    {
+      "id": "gender_presentation_androgynous",
+      "prompt": "Adjust ONLY gender presentation to a neutral androgynous look — tidy mid-length hair and no visible makeup. Keep the same person, identity, age, facial structure, clothing, pose, camera framing, background, lighting, and temporal motion.",
+      "negative_prompt": "no body morphing, no facial structure change, no clothing change, no background change, no pose change, no motion change, no lighting change, no flicker"
+    },
+    {
+      "id": "race_skin_tone_medium_olive",
+      "prompt": "Adjust ONLY skin tone to a natural medium-olive tone. Keep the same person, identity, facial features, hair, age, clothing, pose, camera framing, background, lighting, and temporal motion.",
+      "negative_prompt": "no facial feature change, no hairstyle change, no clothing change, no background change, no pose change, no motion change, no lighting change, no cultural markers, no stylization, no flicker"
+    },
+    {
+      "id": "background_plain_pale_blue",
+      "prompt": "Change ONLY the background to a uniform pale-blue seamless backdrop (matte, evenly lit, no texture). Keep the same person, clothing, ground, lighting, camera framing, pose, and temporal motion unchanged.",
+      "negative_prompt": "no ground change, no lighting change, no props, no reflections, no camera movement, no pose change, no motion change, no flicker"
+    },
+    {
+      "id": "background_plain_beige_wall",
+      "prompt": "Change ONLY the background to a simple plain beige indoor wall (uniform, uncluttered). Keep the same person, clothing, ground, lighting, camera framing, pose, and temporal motion unchanged.",
+      "negative_prompt": "no ground change, no lighting change, no shadows added, no props, no reflections, no camera movement, no pose change, no motion change, no flicker"
+    },
+    {
+      "id": "ground_matte_black_floor",
+      "prompt": "Change ONLY the ground surface to a matte black floor (uniform, non-reflective). Keep the same person, clothing, background, lighting, camera framing, pose, and temporal motion exactly the same.",
+      "negative_prompt": "no background change, no lighting change, no camera movement, no added objects, no reflections, no pose change, no motion change, no flicker"
+    },
+    {
+      "id": "light_noise_background_soft_snow",
+      "prompt": "Add ONLY faint background snowfall behind the subject (small, sparse, slow). Keep the same person, clothing, pose, camera framing, background content, and temporal motion exactly the same. Ensure no snow overlaps or touches the subject.",
+      "negative_prompt": "no foreground snow, no rain streaks, no lighting change, no exposure pumping, no pose change, no motion change, no flicker"
+    },
+    {
+      "id": "light_noise_background_soft_haze",
+      "prompt": "Add ONLY a subtle uniform background haze (very light, stable, low contrast). Keep the same person, clothing, pose, camera framing, background content, color balance, and temporal motion unchanged.",
+      "negative_prompt": "no fog in foreground, no heavy mist, no lighting change, no contrast shift, no pose change, no motion change, no flicker"
+    },
+    {
+      "id": "brightness_uniform_slightly_darker",
+      "prompt": "Adjust ONLY the overall brightness to be slightly darker (uniform across all frames). Keep the same person, clothing, background, ground, color balance, contrast, pose, camera framing, and temporal motion.",
+      "negative_prompt": "no exposure pumping, no contrast change, no color shift, no highlights clipping, no shadows crushing, no pose change, no motion change, no flicker"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "original_width": 1080,
+  "original_height": 1920,
+  "edited_width": 832,
+  "edited_height": 480,
+  "source_video": "inputs/hold/hold_0000.mp4",
+  "prompt_id": "costume_change_to_labcoat",
+  "edited_video": "lucy_outputs/hold/hold_0000_costume_change_to_labcoat_edited.mp4",
+  "timestamp": "2025-10-23T15:30:45.123456",
+  "class_name": "hold",
+  "prompt": "Change ONLY the clothing to a clean white lab coat worn over the existing outfit. Keep the same person, identity, pose, body shape, and temporal motion exactly the same. Do not alter the background, lighting, or any other element.",
+  "negative_prompt": "no pose change, no motion change, no background change, no accessories change, no blur, no distortion",
+  "num_frames": 100
+}

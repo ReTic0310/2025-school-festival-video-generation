@@ -1,0 +1,25 @@
+[project]
+name = "video-generation"
+version = "0.1.0"
+description = "Lucy Edit + SeedVR2 video editing pipeline"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "diffusers @ git+https://github.com/huggingface/diffusers",
+    "torch>=2.0.0",
+    "torchvision>=0.15.0",
+    "torchaudio>=2.0.0",
+    "transformers>=4.30.0",
+    "accelerate>=0.20.0",
+    "opencv-python>=4.8.0",
+    "av>=10.0.0",
+    "einops>=0.6.0",
+    "omegaconf>=2.3.0",
+    "safetensors>=0.3.0",
+    "huggingface-hub>=0.16.0",
+    "pillow>=10.0.0",
+    "numpy>=1.24.0",
+    "imageio>=2.31.0",
+    "imageio-ffmpeg>=0.4.9",
+    "ftfy>=6.1.0",
+]
